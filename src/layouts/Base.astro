@@ -32,6 +32,9 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : un
     {canonical && <meta property="og:url" content={canonical} />}
     <meta name="twitter:card" content="summary_large_image" />
     <script is:inline src="/js-enabled.js"></script>
+    <!-- Google tag (gtag.js): Google Ads, konversi Page view. Inisialisasi di public/gtag.js. -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=AW-18598870165"></script>
+    <script is:inline src="/gtag.js"></script>
   </head>
   <body>
     <a
